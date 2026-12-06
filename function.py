@@ -14,3 +14,10 @@ def buat_sapaan(nama):
 nama = input("Masukkan nama kamu: ")
 sapaan = buat_sapaan(nama)
 print(sapaan)
+
+# INPUT def dapat berisi 2 sumber
+
+def greet(first_name, last_name):
+    print(f"Hi! {first_name} {last_name}")
+
+greet("Rahmat", "Jaya")
