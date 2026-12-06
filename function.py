@@ -21,3 +21,15 @@ def greet(first_name, last_name):
     print(f"Hi! {first_name} {last_name}")
 
 greet("Rahmat", "Jaya")
+
+def increment(number, by):
+    return number + by
+print(increment(10, by=10))
+
+def perkalian(*angka):
+    total = 1
+    for number in angka:
+        total *= number
+    return total
+
+print(perkalian(2, 3, 4, 5, 6, 10))
