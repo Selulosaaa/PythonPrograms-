@@ -23,6 +23,7 @@ print("MASUKKAN OPERASIMU!")
 print("1. pertambahan")
 print("2. pengurangan")
 print("3. perkalian")
+
 while True:
     try:
         operasi = int(input("angka sesuai operasi yang diinginkan(1/2/3) "))
@@ -35,9 +36,6 @@ while True:
     else:
         print("input operasi tidak valid")
         continue
-
-
-
 
 if operasi == 1:
     for angka in list_angka:
